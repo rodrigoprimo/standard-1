@@ -1,7 +1,7 @@
 {
     "name": "graywings/standard",
     "description": "A PHPCS plugin that represents coding standards in Graywings",
-    "type": "library",
+    "type": "phpcodesniffer-standard",
     "license": "MIT",
     "version": "0.0.3",
     "autoload": {
